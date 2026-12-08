@@ -14,7 +14,7 @@ and every number in a project is traced to code or to a source.
 - [x] 0.2a How AI models are built
 - [x] 0.2b How language models behave: one mechanism, capability and limit
 - [x] 0.2c Models, products and tools, ways of working with AI, privacy
-- [ ] 0.2d Diagnosing a request and a fixed prompt template
+- [x] 0.2d Diagnosing failures, a fixed prompt template and an output checklist (JHU exercise pending)
 - [ ] 0.3 Terminal
 - [x] 0.4 Git and GitHub
 
@@ -38,6 +38,7 @@ and every number in a project is traced to code or to a source.
 
 ## Notes
 - [Module 0 terms](notes/module-0-terms.md)
+- [Output checklist: seven questions before using an AI output](notes/output-checklist.md)
 
 ## License
 
