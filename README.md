@@ -14,9 +14,10 @@ and every number in a project is traced to code or to a source.
 - [x] 0.2a How AI models are built
 - [x] 0.2b How language models behave: one mechanism, capability and limit
 - [x] 0.2c Models, products and tools, ways of working with AI, privacy
-- [x] 0.2d Diagnosing failures, a fixed prompt template and an output checklist (JHU exercise pending)
+- [x] 0.2d Diagnosing failures, a fixed prompt template and an output checklist
 - [x] 0.3 Terminal and VS Code (hands-on exercise pending)
 - [x] 0.4 Git and GitHub
+- [x] 0.5 Working in a team: Scrum, data-request tickets, dev/test/prod ([project board](https://github.com/users/eshedlin/projects/2))
 
 ### Later modules
 - [ ] Module 1: SQL
